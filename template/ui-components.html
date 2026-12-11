@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-surface="light" data-bsk-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap 5.3 UI Components Kit — BlueSky Admin (Bootstrap 5.3)</title>
+  <script>(function(){try{var s=localStorage.getItem("bsk_surface")||"light";var a=localStorage.getItem("bsk_accent")||"sky";var c=localStorage.getItem("bsk_collapsed")||"0";var r=localStorage.getItem("bsk_radius")||"14";document.documentElement.setAttribute("data-bs-surface",s);document.documentElement.setAttribute("data-bs-theme",(s==="light"||s==="warm"||s==="ocean")?"light":"dark");document.documentElement.setAttribute("data-bsk-accent",a);document.documentElement.style.setProperty("--bsk-radius",r+"px");if(c==="1")document.documentElement.classList.add("sidebar-collapsed");}catch(e){}})();</script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/bluesky.css" />
+</head>
+<body>
+  <div class="bsk-backdrop" id="bskBackdrop"></div>
+  <div class="bsk-shell">
+    <aside class="bsk-sidebar">
+      <a class="bsk-brand" href="index.html">
+        <span class="bsk-logo-mark">B</span>
+        <span class="bsk-brand-text">BlueSky <span class="badge bg-primary-subtle text-primary ms-1" style="font-size:10px;">BS5</span></span>
+      </a>
+      <nav class="bsk-nav-scroll"><div class="bsk-nav-label">OVERVIEW & HUB</div><div class="bsk-nav-group"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-hub" aria-expanded="false"><i class="bi bi-grid-3x3-gap"></i><span class="bsk-nav-text">Pages & Frontend</span><span class="badge bg-primary-subtle text-primary bsk-nav-text" style="font-size:10px;">118</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu " id="nav-hub"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-hub-dir" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Master Directories</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-hub-dir"><a class="bsk-nav-link " href="pages-directory.html" title="All 118 Pages Hub"><i class="bi bi-dot"></i><span class="bsk-nav-text">All 118 Pages Hub</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">118</span></a><a class="bsk-nav-link " href="site-directory-fe.html" title="52 Frontend Pages"><i class="bi bi-dot"></i><span class="bsk-nav-text">52 Frontend Pages</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">52</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-hub-landings" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">10 Industry Landings</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-hub-landings"><a class="bsk-nav-link " href="landing.html" title="SaaS Platform"><i class="bi bi-dot"></i><span class="bsk-nav-text">SaaS Platform</span></a><a class="bsk-nav-link " href="site-fintech.html" title="FinTech Calculator"><i class="bi bi-dot"></i><span class="bsk-nav-text">FinTech Calculator</span></a><a class="bsk-nav-link " href="site-education.html" title="Online Academy"><i class="bi bi-dot"></i><span class="bsk-nav-text">Online Academy</span></a><a class="bsk-nav-link " href="site-healthcare.html" title="Medical Clinic"><i class="bi bi-dot"></i><span class="bsk-nav-text">Medical Clinic</span></a><a class="bsk-nav-link " href="site-realestate.html" title="Real Estate"><i class="bi bi-dot"></i><span class="bsk-nav-text">Real Estate</span></a><a class="bsk-nav-link " href="site-event.html" title="Tech Summit"><i class="bi bi-dot"></i><span class="bsk-nav-text">Tech Summit</span></a><a class="bsk-nav-link " href="site-agency.html" title="Digital Agency"><i class="bi bi-dot"></i><span class="bsk-nav-text">Digital Agency</span></a><a class="bsk-nav-link " href="site-startup.html" title="Tech Startup"><i class="bi bi-dot"></i><span class="bsk-nav-text">Tech Startup</span></a><a class="bsk-nav-link " href="site-travel.html" title="Travel & Booking"><i class="bi bi-dot"></i><span class="bsk-nav-text">Travel & Booking</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">NEW</span></a><a class="bsk-nav-link " href="site-price-compare.html" title="Price Comparison"><i class="bi bi-dot"></i><span class="bsk-nav-text">Price Comparison</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">NEW</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-hub-store" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Storefront & Blog</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-hub-store"><a class="bsk-nav-link " href="site-store.html" title="Storefront Shop"><i class="bi bi-dot"></i><span class="bsk-nav-text">Storefront Shop</span></a><a class="bsk-nav-link " href="site-product-detail.html" title="Product Detail"><i class="bi bi-dot"></i><span class="bsk-nav-text">Product Detail</span></a><a class="bsk-nav-link " href="site-cart.html" title="Shopping Cart"><i class="bi bi-dot"></i><span class="bsk-nav-text">Shopping Cart</span></a><a class="bsk-nav-link " href="site-checkout.html" title="Checkout Flow"><i class="bi bi-dot"></i><span class="bsk-nav-text">Checkout Flow</span></a><a class="bsk-nav-link " href="site-blog.html" title="Editorial Blog"><i class="bi bi-dot"></i><span class="bsk-nav-text">Editorial Blog</span></a><a class="bsk-nav-link " href="site-blog-post.html" title="Long-Form Article"><i class="bi bi-dot"></i><span class="bsk-nav-text">Long-Form Article</span></a></div></div></div><div class="bsk-nav-label">DASHBOARDS (12)</div><div class="bsk-nav-group"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-dash" aria-expanded="false"><i class="bi bi-speedometer2"></i><span class="bsk-nav-text">Analytics Dashboards</span><span class="badge bg-primary-subtle text-primary bsk-nav-text" style="font-size:10px;">12</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu " id="nav-dash"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-dash-core" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Core Growth & Traffic</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-dash-core"><a class="bsk-nav-link " href="index.html" title="Executive SaaS"><i class="bi bi-dot"></i><span class="bsk-nav-text">Executive SaaS</span></a><a class="bsk-nav-link " href="dashboard-traffic.html" title="Traffic & Referrers"><i class="bi bi-dot"></i><span class="bsk-nav-text">Traffic & Referrers</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">LIVE</span></a><a class="bsk-nav-link " href="dashboard-ecommerce.html" title="E-Commerce Sales"><i class="bi bi-dot"></i><span class="bsk-nav-text">E-Commerce Sales</span></a><a class="bsk-nav-link " href="dashboard-marketing.html" title="Marketing ROAS"><i class="bi bi-dot"></i><span class="bsk-nav-text">Marketing ROAS</span></a><a class="bsk-nav-link " href="dashboard-usage.html" title="API & Token Usage"><i class="bi bi-dot"></i><span class="bsk-nav-text">API & Token Usage</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">NEW</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-dash-ops" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Finance & Operations</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-dash-ops"><a class="bsk-nav-link " href="dashboard-crm.html" title="CRM Pipeline"><i class="bi bi-dot"></i><span class="bsk-nav-text">CRM Pipeline</span></a><a class="bsk-nav-link " href="dashboard-finance.html" title="FinTech Treasury"><i class="bi bi-dot"></i><span class="bsk-nav-text">FinTech Treasury</span></a><a class="bsk-nav-link " href="dashboard-projects.html" title="Project Ops"><i class="bi bi-dot"></i><span class="bsk-nav-text">Project Ops</span></a><a class="bsk-nav-link " href="dashboard-hr.html" title="HR Analytics"><i class="bi bi-dot"></i><span class="bsk-nav-text">HR Analytics</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-dash-vert" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Industry Verticals</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-dash-vert"><a class="bsk-nav-link " href="dashboard-logistics.html" title="Logistics & Fleet"><i class="bi bi-dot"></i><span class="bsk-nav-text">Logistics & Fleet</span></a><a class="bsk-nav-link " href="dashboard-healthcare.html" title="Healthcare Clinic"><i class="bi bi-dot"></i><span class="bsk-nav-text">Healthcare Clinic</span></a><a class="bsk-nav-link " href="dashboard-realestate.html" title="Real Estate"><i class="bi bi-dot"></i><span class="bsk-nav-text">Real Estate</span></a></div></div></div><div class="bsk-nav-label">WORKSPACE APPS (17)</div><div class="bsk-nav-group"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-apps" aria-expanded="false"><i class="bi bi-app-indicator"></i><span class="bsk-nav-text">Workspace Apps</span><span class="badge bg-primary-subtle text-primary bsk-nav-text" style="font-size:10px;">17</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu " id="nav-apps"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-apps-pub" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Publishing & Community</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-apps-pub"><a class="bsk-nav-link " href="app-wp-seo.html" title="WP Blog & SEO"><i class="bi bi-dot"></i><span class="bsk-nav-text">WP Blog & SEO</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">SEO</span></a><a class="bsk-nav-link " href="app-board.html" title="Board / Forum"><i class="bi bi-dot"></i><span class="bsk-nav-text">Board / Forum</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">CRUD</span></a><a class="bsk-nav-link " href="app-tickets.html" title="Support Tickets"><i class="bi bi-dot"></i><span class="bsk-nav-text">Support Tickets</span></a><a class="bsk-nav-link " href="app-assistant.html" title="Prompt Studio"><i class="bi bi-dot"></i><span class="bsk-nav-text">Prompt Studio</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">NEW</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-apps-team" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Team Productivity</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-apps-team"><a class="bsk-nav-link " href="app-kanban.html" title="Kanban Drag & Drop"><i class="bi bi-dot"></i><span class="bsk-nav-text">Kanban Drag & Drop</span></a><a class="bsk-nav-link " href="app-calendar.html" title="Calendar (Y/M/W/D)"><i class="bi bi-dot"></i><span class="bsk-nav-text">Calendar (Y/M/W/D)</span></a><a class="bsk-nav-link " href="app-inbox.html" title="Support Inbox"><i class="bi bi-dot"></i><span class="bsk-nav-text">Support Inbox</span></a><a class="bsk-nav-link " href="app-chat.html" title="Team Chat"><i class="bi bi-dot"></i><span class="bsk-nav-text">Team Chat</span></a><a class="bsk-nav-link " href="app-file-manager.html" title="File Manager"><i class="bi bi-dot"></i><span class="bsk-nav-text">File Manager</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-apps-biz" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Commerce & DevOps</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-apps-biz"><a class="bsk-nav-link " href="app-invoices.html" title="Invoice Builder"><i class="bi bi-dot"></i><span class="bsk-nav-text">Invoice Builder</span></a><a class="bsk-nav-link " href="app-invoice-list.html" title="Invoices Ledger"><i class="bi bi-dot"></i><span class="bsk-nav-text">Invoices Ledger</span></a><a class="bsk-nav-link " href="app-customers.html" title="Customers"><i class="bi bi-dot"></i><span class="bsk-nav-text">Customers</span></a><a class="bsk-nav-link " href="app-products.html" title="Products Catalog"><i class="bi bi-dot"></i><span class="bsk-nav-text">Products Catalog</span></a><a class="bsk-nav-link " href="app-product-edit.html" title="Add / Edit Product"><i class="bi bi-dot"></i><span class="bsk-nav-text">Add / Edit Product</span></a><a class="bsk-nav-link " href="app-orders.html" title="Order Tracking"><i class="bi bi-dot"></i><span class="bsk-nav-text">Order Tracking</span></a><a class="bsk-nav-link " href="app-users.html" title="Users & RBAC"><i class="bi bi-dot"></i><span class="bsk-nav-text">Users & RBAC</span></a><a class="bsk-nav-link " href="app-api-keys.html" title="API Keys & Webhooks"><i class="bi bi-dot"></i><span class="bsk-nav-text">API Keys & Webhooks</span></a><a class="bsk-nav-link " href="app-audit-logs.html" title="Audit Logs"><i class="bi bi-dot"></i><span class="bsk-nav-text">Audit Logs</span></a></div></div></div><div class="bsk-nav-label">UI KIT, FORMS & PAGES</div><div class="bsk-nav-group"><button type="button" class="bsk-nav-link bsk-nav-toggle fw-semibold" data-bs-toggle="collapse" data-bs-target="#nav-ui" aria-expanded="true"><i class="bi bi-layers"></i><span class="bsk-nav-text">UI Kit & Data</span><span class="badge bg-primary-subtle text-primary bsk-nav-text" style="font-size:10px;">13</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu show" id="nav-ui"><button type="button" class="bsk-nav-link bsk-nav-toggle fw-semibold text-primary" data-bs-toggle="collapse" data-bs-target="#nav-ui-base" aria-expanded="true"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Bootstrap 5.3 Elements</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 show" id="nav-ui-base"><a class="bsk-nav-link active" href="ui-components.html" title="Full BS5 UI Kit"><i class="bi bi-dot"></i><span class="bsk-nav-text">Full BS5 UI Kit</span></a><a class="bsk-nav-link " href="ui-buttons.html" title="Buttons & Groups"><i class="bi bi-dot"></i><span class="bsk-nav-text">Buttons & Groups</span></a><a class="bsk-nav-link " href="ui-cards.html" title="Cards & Layouts"><i class="bi bi-dot"></i><span class="bsk-nav-text">Cards & Layouts</span></a><a class="bsk-nav-link " href="ui-alerts.html" title="Alerts & Toasts"><i class="bi bi-dot"></i><span class="bsk-nav-text">Alerts & Toasts</span></a><a class="bsk-nav-link " href="ui-modals.html" title="Modals & Offcanvas"><i class="bi bi-dot"></i><span class="bsk-nav-text">Modals & Offcanvas</span></a><a class="bsk-nav-link " href="ui-tabs.html" title="Tabs & Pills"><i class="bi bi-dot"></i><span class="bsk-nav-text">Tabs & Pills</span></a><a class="bsk-nav-link " href="ui-accordions.html" title="Accordions"><i class="bi bi-dot"></i><span class="bsk-nav-text">Accordions</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-ui-data" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Charts, Tables & Forms</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-ui-data"><a class="bsk-nav-link " href="ui-charts.html" title="Charts (10 Types)"><i class="bi bi-dot"></i><span class="bsk-nav-text">Charts (10 Types)</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">10</span></a><a class="bsk-nav-link " href="ui-tables.html" title="DataTables + CSV"><i class="bi bi-dot"></i><span class="bsk-nav-text">DataTables + CSV</span></a><a class="bsk-nav-link " href="ui-forms.html" title="Form Wizard (3-Step)"><i class="bi bi-dot"></i><span class="bsk-nav-text">Form Wizard (3-Step)</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-ui-pro" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Bestseller Pro Modules</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-ui-pro"><a class="bsk-nav-link " href="ui-editors.html" title="Editors & Dropzone"><i class="bi bi-dot"></i><span class="bsk-nav-text">Editors & Dropzone</span></a><a class="bsk-nav-link " href="ui-notifications.html" title="Toasts & Popups"><i class="bi bi-dot"></i><span class="bsk-nav-text">Toasts & Popups</span></a><a class="bsk-nav-link " href="ui-widgets.html" title="Live KPI Widgets"><i class="bi bi-dot"></i><span class="bsk-nav-text">Live KPI Widgets</span></a></div></div></div><div class="bsk-nav-group"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-pages" aria-expanded="false"><i class="bi bi-file-earmark-richtext"></i><span class="bsk-nav-text">Pages & Auth</span><span class="badge bg-primary-subtle text-primary bsk-nav-text" style="font-size:10px;">22</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu " id="nav-pages"><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-pages-acc" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Account & Monetization</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-pages-acc"><a class="bsk-nav-link " href="pages-settings.html" title="Settings (6 Tabs)"><i class="bi bi-dot"></i><span class="bsk-nav-text">Settings (6 Tabs)</span></a><a class="bsk-nav-link " href="pages-billing.html" title="Billing & Quotas"><i class="bi bi-dot"></i><span class="bsk-nav-text">Billing & Quotas</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">NEW</span></a><a class="bsk-nav-link " href="pages-profile.html" title="Profile + SNS API"><i class="bi bi-dot"></i><span class="bsk-nav-text">Profile + SNS API</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">SNS</span></a><a class="bsk-nav-link " href="pages-pricing.html" title="Pricing & Matrix"><i class="bi bi-dot"></i><span class="bsk-nav-text">Pricing & Matrix</span></a><a class="bsk-nav-link " href="pages-emails.html" title="Email Templates (5)"><i class="bi bi-dot"></i><span class="bsk-nav-text">Email Templates (5)</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">NEW</span></a><a class="bsk-nav-link " href="docs.html" title="Developer Docs"><i class="bi bi-dot"></i><span class="bsk-nav-text">Developer Docs</span><span class="badge bg-info-subtle text-info ms-auto bsk-nav-text" style="font-size:9px;">DOCS</span></a></div><button type="button" class="bsk-nav-link bsk-nav-toggle " data-bs-toggle="collapse" data-bs-target="#nav-pages-auth" aria-expanded="false"><i class="bi bi-folder2"></i><span class="bsk-nav-text">Auth & System Pages</span><i class="bi bi-chevron-right bsk-nav-chevron"></i></button><div class="collapse bsk-submenu-l3 " id="nav-pages-auth"><a class="bsk-nav-link " href="auth-login.html" title="Sign In"><i class="bi bi-dot"></i><span class="bsk-nav-text">Sign In</span></a><a class="bsk-nav-link " href="auth-login-split.html" title="Sign In (Split)"><i class="bi bi-dot"></i><span class="bsk-nav-text">Sign In (Split)</span></a><a class="bsk-nav-link " href="auth-register.html" title="Sign Up"><i class="bi bi-dot"></i><span class="bsk-nav-text">Sign Up</span></a><a class="bsk-nav-link " href="auth-2fa.html" title="2FA OTP Verify"><i class="bi bi-dot"></i><span class="bsk-nav-text">2FA OTP Verify</span></a><a class="bsk-nav-link " href="auth-lock.html" title="Lock Screen"><i class="bi bi-dot"></i><span class="bsk-nav-text">Lock Screen</span></a><a class="bsk-nav-link " href="pages-404.html" title="404 Error"><i class="bi bi-dot"></i><span class="bsk-nav-text">404 Error</span></a></div></div></div></nav>
+      <div class="bsk-sidebar-foot">
+        <div class="bsk-sidebar-foot-full bg-subtle rounded-3 p-2 border">
+          <div class="d-flex justify-content-between small fw-bold mb-1"><span>Cloud Quota</span><span class="text-primary">74%</span></div>
+          <div class="progress" style="height:6px;"><div class="progress-bar bg-primary" style="width:74%;"></div></div>
+          <div class="small text-muted mt-1" style="font-size:11px;">BlueSkyWorks Enterprise</div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="bsk-main">
+      <header class="bsk-topbar">
+        <div class="d-flex align-items-center gap-2">
+          <button class="bsk-icon-btn" id="sidebarToggle" type="button" title="Toggle Sidebar" aria-label="Toggle Sidebar"><i class="bi bi-layout-sidebar-inset"></i></button>
+          <button class="bsk-cmd-btn d-none d-md-inline-flex" type="button" data-bs-toggle="modal" data-bs-target="#cmdModal">
+            <i class="bi bi-search"></i><span>Jump to any page...</span><kbd class="ms-auto small opacity-75">Ctrl K</kbd>
+          </button>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <a href="landing.html" class="btn btn-sm btn-outline-secondary d-none d-sm-inline-flex align-items-center gap-1"><i class="bi bi-globe2"></i><span>Frontend Site</span></a>
+          <button class="bsk-icon-btn" id="quickThemeBtn" type="button" title="Toggle Light / Dark"><i class="bi bi-moon-stars"></i></button>
+          <button class="bsk-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#customizerDrawer" title="Theme Customizer"><i class="bi bi-palette"></i></button>
+          <div class="dropdown">
+            <button class="bsk-icon-btn position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" title="Notifications">
+              <i class="bi bi-bell"></i>
+              <span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"></span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-end p-2 shadow" style="width:290px;">
+              <div class="px-2 py-1 fw-bold small border-bottom mb-1">Notifications</div>
+              <a class="dropdown-item small py-2" href="app-wp-seo.html"><i class="bi bi-wordpress text-primary me-2"></i>SEO post score hit 100/100</a>
+              <a class="dropdown-item small py-2" href="dashboard-ecommerce.html"><i class="bi bi-bag-check text-success me-2"></i>New $299 license order</a>
+              <a class="dropdown-item small py-2" href="app-inbox.html"><i class="bi bi-envelope text-warning me-2"></i>2 unread support tickets</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <button class="btn btn-sm d-flex align-items-center gap-2 border rounded-3 bg-subtle text-reset" type="button" data-bs-toggle="dropdown">
+              <span class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center fw-bold" style="width:28px;height:28px;font-size:12px;">BK</span>
+              <span class="d-none d-lg-inline small fw-semibold">Alex Kim</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end shadow p-1">
+              <li><a class="dropdown-item small" href="pages-profile.html"><i class="bi bi-person me-2"></i>Profile</a></li>
+              <li><a class="dropdown-item small" href="pages-settings.html"><i class="bi bi-sliders me-2"></i>Settings</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item small text-danger" href="auth-login.html"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="bsk-content">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <h1 class="h3 fw-bold mb-1" style="letter-spacing:-0.02em;">Bootstrap 5.3 UI Components Kit</h1>
+            <p class="text-muted small mb-0">Production-ready buttons, badges, alerts, accordions, progress bars, and modals.</p>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="app-wp-seo.html" class="btn btn-sm btn-outline-secondary"><i class="bi bi-wordpress me-1"></i>WP SEO Engine</a>
+            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="offcanvas" data-bs-target="#customizerDrawer"><i class="bi bi-sliders me-1"></i>Customize Theme</button>
+          </div>
+        </div>
+        
+    <div class="row g-4">
+      <div class="col-12 col-lg-6"><div class="card h-100"><div class="card-header fw-bold">Buttons &amp; Badges</div><div class="card-body d-flex flex-wrap gap-2">
+        <button class="btn btn-primary">Primary</button><button class="btn btn-success">Success</button><button class="btn btn-warning">Warning</button><button class="btn btn-danger">Danger</button><button class="btn btn-outline-secondary">Outline</button>
+      </div></div></div>
+      <div class="col-12 col-lg-6"><div class="card h-100"><div class="card-header fw-bold">Contextual Alerts</div><div class="card-body">
+        <div class="alert alert-primary py-2 small mb-2">All 5 color surfaces synchronize automatically via CSS tokens.</div>
+        <div class="alert alert-success py-2 small mb-0">Zero jQuery dependencies — pure Bootstrap 5.3.3 bundle.</div>
+      </div></div></div>
+    </div>
+    <div class="row g-4 mt-1">
+      <div class="col-12 col-lg-6">
+        <div class="card h-100"><div class="card-header fw-bold">Progress Bars, Spinners &amp; Badges</div><div class="card-body d-flex flex-column gap-3">
+          <div class="progress" style="height:10px;"><div class="progress-bar bg-primary" style="width:75%;">75%</div></div>
+          <div class="progress" style="height:10px;"><div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width:88%;">88%</div></div>
+          <div class="d-flex flex-wrap gap-2 align-items-center">
+            <span class="badge bg-primary">Primary</span><span class="badge bg-success-subtle text-success">Success Soft</span>
+            <span class="badge bg-warning-subtle text-warning">Warning</span><span class="badge bg-danger-subtle text-danger">Critical</span>
+            <div class="spinner-border spinner-border-sm text-primary ms-2" role="status"></div>
+            <div class="spinner-grow spinner-grow-sm text-success" role="status"></div>
+          </div>
+        </div></div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <div class="card h-100"><div class="card-header fw-bold">Interactive Modals, Toasts &amp; Accordions</div><div class="card-body">
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#demoUiModal">Open Modal</button>
+            <button class="btn btn-outline-primary btn-sm" onclick="bootstrap.Toast.getOrCreateInstance(document.getElementById('demoUiToast')).show()">Trigger Toast</button>
+            <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="offcanvas" data-bs-target="#customizerDrawer">Open Offcanvas</button>
+          </div>
+          <div class="accordion accordion-flush border rounded-3 overflow-hidden" id="uiAcc">
+            <div class="accordion-item bg-surface"><h2 class="accordion-header"><button class="accordion-button bg-surface text-reset small fw-bold py-2" data-bs-toggle="collapse" data-bs-target="#ua1">Bootstrap 5.3 Native Accordion</button></h2><div id="ua1" class="accordion-collapse collapse show" data-bs-parent="#uiAcc"><div class="accordion-body small text-muted">Zero jQuery — powered purely by bootstrap.bundle.min.js.</div></div></div>
+            <div class="accordion-item bg-surface"><h2 class="accordion-header"><button class="accordion-button collapsed bg-surface text-reset small fw-bold py-2" data-bs-toggle="collapse" data-bs-target="#ua2">5 Synchronized Color Surfaces</button></h2><div id="ua2" class="accordion-collapse collapse" data-bs-parent="#uiAcc"><div class="accordion-body small text-muted">Automatically adapts across Light, Warm Paper, Soft Slate, Midnight Navy &amp; Forest Dim.</div></div></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+    <div class="row g-4 mt-1">
+      <div class="col-12 col-lg-6">
+        <div class="card h-100"><div class="card-header fw-bold">Nav Tabs, Breadcrumbs &amp; Pagination</div><div class="card-body d-flex flex-column gap-3">
+          <ul class="nav nav-pills nav-fill gap-1 bg-subtle p-1 rounded-3" role="tablist">
+            <li class="nav-item"><button class="nav-link active btn-sm" data-bs-toggle="pill" data-bs-target="#ut1" type="button">Overview</button></li>
+            <li class="nav-item"><button class="nav-link btn-sm" data-bs-toggle="pill" data-bs-target="#ut2" type="button">Tokens</button></li>
+            <li class="nav-item"><button class="nav-link btn-sm" data-bs-toggle="pill" data-bs-target="#ut3" type="button">Usage</button></li>
+          </ul>
+          <div class="tab-content small text-muted p-2 bg-subtle rounded-3">
+            <div class="tab-pane fade show active" id="ut1">Native Bootstrap 5.3 tab panels with smooth transitions.</div>
+            <div class="tab-pane fade" id="ut2">Synchronized across all 5 light, warm, and dark surfaces.</div>
+            <div class="tab-pane fade" id="ut3">Copy and paste into any HTML, PHP, Laravel, or Django view.</div>
+          </div>
+          <nav aria-label="breadcrumb"><ol class="breadcrumb small mb-0"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item"><a href="pages-directory.html">UI Kit</a></li><li class="breadcrumb-item active">Components</li></ol></nav>
+          <ul class="pagination pagination-sm mb-0"><li class="page-item disabled"><a class="page-link" href="#">Prev</a></li><li class="page-item active"><a class="page-link" href="#">1</a></li><li class="page-item"><a class="page-link" href="#">2</a></li><li class="page-item"><a class="page-link" href="#">3</a></li><li class="page-item"><a class="page-link" href="#">Next</a></li></ul>
+        </div></div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <div class="card h-100"><div class="card-header fw-bold">Input Groups, Switches, Dropdowns &amp; Dedicated UI Pages</div><div class="card-body d-flex flex-column gap-3">
+          <div class="input-group input-group-sm"><span class="input-group-text">https://</span><input type="text" class="form-control" value="blueskyworks.dev" /><button class="btn btn-primary" type="button">Verify</button></div>
+          <div class="d-flex flex-wrap gap-3 small">
+            <div class="form-check form-switch"><input class="form-check-input" type="checkbox" checked id="swA" /><label class="form-check-label" for="swA">Auto-Save</label></div>
+            <div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="swB" /><label class="form-check-label" for="swB">Compact Density</label></div>
+            <div class="dropdown"><button class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">Quick Actions</button><ul class="dropdown-menu shadow p-1"><li><a class="dropdown-item small" href="ui-buttons.html">Buttons Page</a></li><li><a class="dropdown-item small" href="ui-cards.html">Cards Page</a></li><li><a class="dropdown-item small" href="ui-modals.html">Modals Page</a></li></ul></div>
+          </div>
+          <div class="d-flex flex-wrap gap-1 pt-2 border-top">
+            <a href="ui-alerts.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Alerts</a>
+            <a href="ui-accordions.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Accordions</a>
+            <a href="ui-buttons.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Buttons</a>
+            <a href="ui-cards.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Cards</a>
+            <a href="ui-modals.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Modals</a>
+            <a href="ui-tabs.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Tabs</a>
+            <a href="ui-editors.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Editors</a>
+            <a href="ui-notifications.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Toasts</a>
+            <a href="ui-widgets.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Widgets</a>
+            <a href="ui-charts.html" class="badge bg-subtle text-reset border text-decoration-none p-2">Charts (10)</a>
+          </div>
+        </div></div>
+      </div>
+    </div>
+    <div class="modal fade" id="demoUiModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h6 class="modal-title fw-bold">Bootstrap 5.3 Modal Dialog</h6><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body small text-muted">Theme-aware centered dialog with full keyboard &amp; accessibility support.</div><div class="modal-footer"><button class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Close</button><button class="btn btn-sm btn-primary" data-bs-dismiss="modal">Confirm</button></div></div></div></div>
+    <div class="position-fixed top-0 end-0 p-3" style="z-index:1090;"><div id="demoUiToast" class="toast align-items-center text-bg-primary border-0" role="alert"><div class="d-flex"><div class="toast-body small fw-semibold">BlueSky Bootstrap 5.3 live toast notification!</div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button></div></div></div>
+
+      </main>
+
+      <footer class="px-4 py-3 border-top small text-muted d-flex flex-wrap justify-content-between gap-2">
+        <span>© 2026 BlueSky Admin by BlueSkyWorks • Bootstrap 5.3.3 Pure HTML5</span>
+        <span>116 Complete Pages • 7 Surfaces × 5 Accents (35 Themes) • 3-Level Menu • Zero jQuery</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Floating Customizer Button -->
+  <button class="bsk-gear-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#customizerDrawer" title="Live Theme Customizer"><i class="bi bi-gear-fill"></i></button>
+
+  <!-- Live Theme Customizer Offcanvas -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="customizerDrawer">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold"><i class="bi bi-palette me-2 text-primary"></i>Live Theme Customizer</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-4">
+      <div>
+        <div class="small fw-bold text-uppercase text-muted mb-2">7 Color Surfaces</div>
+        <div class="d-grid gap-2">
+          <button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="light"><i class="bi bi-sun me-2"></i>Porcelain Light</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="warm"><i class="bi bi-book me-2"></i>Warm Paper</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="dark"><i class="bi bi-moon me-2"></i>Soft Slate Dark</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="midnight"><i class="bi bi-stars me-2"></i>Midnight Navy</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="forest"><i class="bi bi-tree me-2"></i>Forest Dim</button><button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="royal"><i class="bi bi-gem me-2"></i>Royal Purple Dark</button><button type="button" class="btn btn-sm btn-outline-secondary text-start" data-set-surface="ocean"><i class="bi bi-droplet me-2"></i>Ocean Breeze Light</button>
+        </div>
+      </div>
+      <div>
+        <div class="small fw-bold text-uppercase text-muted mb-2">5 Brand Accents</div>
+        <div class="d-flex gap-2">
+          <button type="button" class="bsk-swatch" data-set-accent="sky" style="background:#0284c7;" title="Sky"></button>
+          <button type="button" class="bsk-swatch" data-set-accent="indigo" style="background:#4f46e5;" title="Indigo"></button>
+          <button type="button" class="bsk-swatch" data-set-accent="emerald" style="background:#059669;" title="Emerald"></button>
+          <button type="button" class="bsk-swatch" data-set-accent="crimson" style="background:#e11d48;" title="Crimson"></button>
+          <button type="button" class="bsk-swatch" data-set-accent="amber" style="background:#d97706;" title="Amber"></button>
+        </div>
+      </div>
+      <div>
+        <div class="d-flex justify-content-between small fw-bold text-muted mb-1"><span>Card Border Radius</span><span id="custRadiusVal">14px</span></div>
+        <input type="range" class="form-range" id="custRadius" min="4" max="24" value="14" />
+      </div>
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" id="custBoxed" />
+        <label class="form-check-label small fw-semibold" for="custBoxed">Boxed Content Layout (1280px)</label>
+      </div>
+      <div class="mt-auto">
+        <button type="button" class="btn btn-outline-danger w-100 btn-sm" id="custReset"><i class="bi bi-arrow-counterclockwise me-1"></i>Reset to Defaults</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal (Ctrl+K) -->
+  <div class="modal fade" id="cmdModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content shadow-lg">
+        <div class="modal-header border-bottom py-2">
+          <i class="bi bi-search text-muted me-2"></i>
+          <input type="text" class="form-control border-0 bg-transparent shadow-none" id="cmdSearchInput" placeholder="Search pages, apps, dashboards..." />
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-2" style="max-height:360px;overflow-y:auto;">
+          <div class="list-group list-group-flush" id="cmdResults"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/bluesky.js"></script>
+  
+</body>
+</html>

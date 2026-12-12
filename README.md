@@ -28,6 +28,7 @@ Open `template/index.html` directly in any browser—no `npm install`, no Webpac
 ---
 
 ## More Templates by BlueSkyWorks
+- **:sparkles: [Aether — Minimal Linear & Stripe-Style AI SaaS Admin (29 Pages, Zero jQuery)](https://aether-saas-admin.pages.dev/)** — Obsidian Dark + Crisp Light, Chart.js v4, Streaming AI Playground, Drag & Drop Kanban, ⌘K Command Palette
 - **[BlueSky WP v3.0 — Native WordPress 6.8 FSE Theme ($49)](https://kimycreations.gumroad.com/l/vxcprm)** ([Live Demo](https://bluesky-wp-demo.pages.dev/))
 - **[BlueSky Next — Next.js 16 + React 19 + Tailwind CSS v4 Admin & AI SaaS Kit ($59)](https://kimycreations.gumroad.com/l/teprmq)** ([Live Demo](https://bluesky-next-demo.pages.dev/))
 

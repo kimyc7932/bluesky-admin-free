@@ -23,7 +23,7 @@ Open `template/index.html` directly in any browser—no `npm install`, no Webpac
 | **5 Standalone Responsive Email Templates** (Desktop/375px Preview + Copy HTML) | — | :white_check_mark: |
 | **Modular `src/` SCSS + Partials & Node.js / Laravel / Django Starters** | — | :white_check_mark: |
 
-:point_right: **[Upgrade to Full 118-Page Pro Version](https://bluesky-admin-1dt.pages.dev/pages-pricing.html)**
+:point_right: **[Get Full 118-Page Pro Version ($29 Launch on Gumroad)](https://kimycreations.gumroad.com/l/xypefx)** &nbsp;|&nbsp; :fire: **[All-Access 3-in-1 Bundle — Save 33% ($99)](https://kimycreations.gumroad.com/l/hmcepl)**
 
 ---
 

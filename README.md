@@ -23,13 +23,13 @@ Open `template/index.html` directly in any browser—no `npm install`, no Webpac
 | **5 Standalone Responsive Email Templates** (Desktop/375px Preview + Copy HTML) | — | :white_check_mark: |
 | **Modular `src/` SCSS + Partials & Node.js / Laravel / Django Starters** | — | :white_check_mark: |
 
-:point_right: **[Get Full 118-Page Pro Version ($29 Launch on Gumroad)](https://kimycreations.gumroad.com/l/xypefx)** &nbsp;|&nbsp; :fire: **[All-Access 3-in-1 Bundle — Save 33% ($99)](https://kimycreations.gumroad.com/l/hmcepl)**
+:point_right: **[Get Full 118-Page Pro Version ($29 on Gumroad)](https://kimycreations.gumroad.com/l/xypefx)** &nbsp;|&nbsp; :shopping_cart: **[Buy on Codester](https://www.codester.com/items/80260/bluesky-admin-118-page-bootstrap-5-3-kit?ref=seungwookim)** &nbsp;|&nbsp; :fire: **[All-Access 3-in-1 Bundle ($99)](https://kimycreations.gumroad.com/l/hmcepl)**
 
 ---
 
 ## More Templates by BlueSkyWorks
 - **:sparkles: [Aether — Minimal Linear & Stripe-Style AI SaaS Admin ($29, 29 Pages)](https://kimycreations.gumroad.com/l/fsnvez)** ([Live Demo](https://aether-saas-admin.pages.dev/)) · **[Aether + BlueSky 147p Dual Bundle ($49)](https://kimycreations.gumroad.com/l/sseyz)**
-- **[BlueSky WP v3.0 — Native WordPress 6.8 FSE Theme ($49)](https://kimycreations.gumroad.com/l/vxcprm)** ([Live Demo](https://bluesky-wp-demo.pages.dev/))
+- **[BlueSky WP v3.0 — Native WordPress 6.8 FSE Theme ($49)](https://kimycreations.gumroad.com/l/vxcprm)** ([Live Demo](https://bluesky-wp-demo.pages.dev/) · [Codester](https://www.codester.com/items/80149/bluesky-wp-wordpress-6-8-fse-seo-theme?ref=seungwookim))
 - **[BlueSky Next — Next.js 16 + React 19 + Tailwind CSS v4 Admin & AI SaaS Kit ($59)](https://kimycreations.gumroad.com/l/teprmq)** ([Live Demo](https://bluesky-next-demo.pages.dev/))
 
 ---
